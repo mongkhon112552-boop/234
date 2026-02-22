@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ทานข้าวยังครับ 💕</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: "Kanit", sans-serif;
+        background: linear-gradient(135deg, #ff9ccf, #ffcce6);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .container {
+        background: white;
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 10px 25px rgba(255, 105, 180, 0.4);
+        text-align: center;
+        width: 300px;
+        transition: 0.5s;
+    }
+
+    h1 {
+        color: #ff4da6;
+        margin-bottom: 10px;
+    }
+
+    p {
+        color: #ff66b2;
+        font-size: 18px;
+    }
+
+    input {
+        padding: 10px;
+        width: 80%;
+        border-radius: 10px;
+        border: 2px solid #ff99cc;
+        outline: none;
+        margin-top: 15px;
+        text-align: center;
+        font-size: 16px;
+    }
+
+    button {
+        margin-top: 15px;
+        padding: 10px 20px;
+        border-radius: 20px;
+        border: none;
+        background: #ff66b2;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #ff3385;
+        transform: scale(1.05);
+    }
+
+    .hidden {
+        display: none;
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="container" id="page1">
+    <h1>ทำอะไรอยู่ครับ 💕</h1>
+    <p>ทานข้าวหรือยังน้าา 🍚</p>
+    <input type="password" id="password" placeholder="ใส่รหัสก่อนนะคะ">
+    <br>
+    <button onclick="checkPassword()">ยืนยันรหัส 💗</button>
+</div>
+
+<div class="container hidden" id="page2">
+    <h1>เก่งมากเลย 💖</h1>
+    <p>ใส่รหัสถูกแล้ววว 🎉</p>
+    <p>อย่าลืมทานข้าวนะครับ เป็นห่วงน้าา 💕</p>
+</div>
+
+<script>
+function checkPassword() {
+    var pass = document.getElementById("password").value;
+    if(pass === "123456") {
+        document.getElementById("page1").classList.add("hidden");
+        document.getElementById("page2").classList.remove("hidden");
+    } else {
+        alert("รหัสไม่ถูกต้องนะคะ 💔");
+    }
+}
+</script>
+
+</body>
+</html>
